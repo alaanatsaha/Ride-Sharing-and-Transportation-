@@ -1,4 +1,4 @@
-# GoRide - Ride-Sharing and Transportation Management System
+# Ride-Sharing and Transportation Management System
 
 ## Overview
 A mobile ride-sharing platform connecting passengers with nearby approved drivers.
